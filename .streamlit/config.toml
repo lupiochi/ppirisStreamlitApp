@@ -1,0 +1,12 @@
+[theme]
+primaryColor     = "#1f6feb"
+backgroundColor  = "#ffffff"
+secondaryBackgroundColor = "#f0f4ff"
+textColor        = "#1e2030"
+font             = "sans serif"
+
+[server]
+# Increase the upload size limit for large FASTA files
+maxUploadSize = 200  # MB
+# Recommended for remote/cluster deployment
+headless = true
